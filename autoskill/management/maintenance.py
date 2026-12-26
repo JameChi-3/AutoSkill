@@ -653,8 +653,18 @@ class SkillMaintainer:
         )
 
         best_any = similar[0] if similar else None
-        best_user = next((h for h in similar if not _is_library_skill(h.skill)), None)
-        best_library = next((h for h in similar if _is_library_skill(h.skill)), None)
+        
+        # best_user = next((h for h in similar if not _is_library_skill(h.skill)), None)
+        # best_library = next((h for h in similar if _is_library_skill(h.skill)), None)
+        
+        best_user = None
+        best_library = None
+        for h in similar:
+            if _is_library_skill(h.skill):
+                if best_library is None:
+                    best_library = h
+            elif best_user is None:
+                best_user = h
 
         def _create_new() -> Skill:
             """Run create new."""
@@ -687,6 +697,8 @@ class SkillMaintainer:
             return created
 
         if self._llm is not None:
+
+            # LLM 判定后续的动作 
             try:
                 action, target_skill_id, _reason = _decide_candidate_action_with_llm(
                     self._llm,
@@ -726,7 +738,9 @@ class SkillMaintainer:
                     target_skill_id = None
 
             if action == "discard":
+                # 丢弃就什么都不做
                 return None
+            
             if action == "add":
                 return _create_new()
 
@@ -749,6 +763,7 @@ class SkillMaintainer:
                     threshold=float(self._config.dedupe_similarity_threshold),
                 ):
                     return _persist_merged(best_user.skill)
+                
                 return _create_new()
 
             # If LLM action is missing/invalid, fall back to deterministic maintenance.
@@ -758,6 +773,7 @@ class SkillMaintainer:
                 threshold=float(self._config.dedupe_similarity_threshold),
             ):
                 return _persist_merged(best_user.skill)
+            
             if (
                 best_any
                 and best_library
@@ -769,12 +785,20 @@ class SkillMaintainer:
                 )
             ):
                 return None
+            
             return _create_new()
 
+        """
         # Fallback / heuristic maintenance:
         # - merge into the best user-owned skill when clearly similar
         # - otherwise, if a shared library skill is clearly similar, discard the candidate to avoid duplication
         # - otherwise, add a new user skill
+        # 回退 / 启发式维护：
+        # - 当候选技能与某个最佳用户自有技能明显相似时，将其合并到该技能中
+        # - 否则，如果某个共享库技能与候选技能明显相似，则丢弃候选技能以避免重复
+        # - 否则，将候选技能作为新的用户技能添加
+        """
+
         if best_user and best_user.score >= self._config.dedupe_similarity_threshold:
             if _can_merge_to(
                 best_user.skill,
@@ -804,6 +828,7 @@ def _decide_candidate_action_with_llm(
     dedupe_threshold: float,
 ) -> Tuple[str, Optional[str], Optional[str]]:
     """
+    决定候选项的skill, 如何进行处理
     Uses an LLM to decide whether to add/merge/discard a candidate skill.
 
     Returns:

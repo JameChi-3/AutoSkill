@@ -156,7 +156,10 @@ class EvalCompiler:
                     provenance={"source": "offline_requirement_stats"},
                 )
             )
-
+        """
+        返回的是 List[EvalRule]，不是字符串，也不是可执行代码，更不是评测结果。
+        它把 skill 内容和历史需求整理成一组可执行的评测规则，后续由 RuleEngine 使用。
+        """
         return rules[: self.config.max_eval_rules]
 
     def _load_requirement_texts(self, *, user_id: str, offline_lineage_key: str) -> List[str]:
@@ -298,9 +301,11 @@ class RuleEngine:
             passed, details = self._evaluate_llm_binary(rule=rule, response_text=response_text, sample=sample, variant=variant)
         else:
             passed, details = False, {"error": f"unsupported rule kind: {rule.kind}"}
+        
         score = 0.0
         if passed:
             score = 2.0 if rule.hard else 1.0
+        
         return RuleOutcome(
             rule_id=rule.rule_id,
             passed=bool(passed),

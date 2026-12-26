@@ -88,6 +88,16 @@ python3 -m SkillEvo.run_autoresearch_skill \
   --min-replay-samples 2
 ```
 
+## Run All Commands
+
+Run all six command examples against an isolated temporary `SkillBank` with mock LLMs:
+
+```bash
+python3 -m SkillEvo.run_readme_commands
+```
+
+Pass `--keep-temp` to keep the generated fixture and SkillEvo artifacts for inspection.
+
 ## Current MVP
 
 Implemented:

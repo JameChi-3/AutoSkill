@@ -104,6 +104,7 @@ class ReplayBuilder:
         )
 
         dataset_path = lineage_dataset_dir(self.config, lineage_id) / "replay_pool.jsonl"
+        print(f"new {dataset_path=}")
         write_jsonl(dataset_path, [x.to_dict() for x in merged])
         upsert_lineage_record(self.config, lineage)
         return lineage, skill_snapshot, merged, online, offline

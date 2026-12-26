@@ -1,7 +1,7 @@
 {
   "version": 1,
   "user_id": "u1",
-  "saved_at_ms": 1770879932536,
+  "saved_at_ms": 1798184934937,
   "sessions": [
     {
       "id": "162c98fb-8367-410c-a085-7cb0f044e92a",
@@ -26,7 +26,10 @@
           "ingest_window": 6,
           "extract_turn_limit": 1,
           "extract_mode": "auto",
-          "assistant_temperature": 0.2
+          "assistant_temperature": 0.2,
+          "usage_tracking_enabled": true,
+          "usage_prune_min_retrieved": 40,
+          "usage_prune_max_used": 0
         },
         "messages": [
           {
@@ -70,7 +73,8 @@
             "content": "一、基本认识\n\n大语言模型的持续演进是指模型在部署后通过人工干预实现能力迭代的技术过程主要包括四种可控路径监督微调指由专业标注团队对特定领域数据进行标注并重新训练模型参数的过程检索增强指通过外部知识库实时补充信息以提升回答准确性的机制增量训练指在原有模型基础上逐步加入新数据进行参数更新的方法强化对齐指基于人类反馈的强化学习即由标注员对输出质量打分并反向优化模型参数的过程上述演进路径均高度依赖人工介入不存在脱离人类控制的自主进化机制当前技术条件下模型不具备自我意识自主决策或脱离预设框架的演化能力\n\n二、主要风险\n\n1．责任主体模糊风险模型服务商以算法黑箱为由规避版本变更披露义务导致事故发生时无法准确认定算法提供者主体责任违反生成式人工智能服务管理暂行办法第12条关于服务提供者应履行安全评估义务的规定\n\n2．监管覆盖空白风险现有网络安全审查办法数据安全法主要规范模型上线前的安全评估未覆盖模型上线后动态知识注入参数微调等持续演进行为形成监管真空地带\n\n3．技术滥用风险部分机构利用持续演进机制植入违规内容或偏见信息通过隐蔽的参数更新规避内容审核违反互联网信息服务算法推荐管理规定第7条关于算法推荐服务提供者不得利用算法推荐服务从事危害国家安全扰乱经济秩序等活动的规定\n\n4．安全回滚缺失风险多数服务商未建立演进过程的完整版本记录与应急回滚机制一旦出现安全漏洞或生成有害内容无法及时恢复至安全状态违反网络安全法第21条关于网络运营者应采取技术措施保障网络安全的规定\n\n三、管理原则\n\n1．人工可控原则所有持续演进行为必须明确人工干预节点与责任人员禁止任何形式的自动化自主演化\n\n2．过程透明原则建立演进日志制度完整记录每次参数更新数据注入版本变更的具体内容时间操作人员及审批流程\n\n3．安全优先原则将安全评估置于演进决策的首要位置任何可能影响内容安全数据安全算法安全的演进行为必须经过前置安全审查\n\n4．责任明确原则明确区分模型开发者服务提供者内容审核方在持续演进过程中的具体责任建立可追溯的责任链条\n\n四、具体建议\n\n1．工业和信息化部应在2025年底前发布大语言模型持续演进备案管理办法依据行政许可法第32条要求所有提供生成式人工智能服务的机构对每次模型参数更新数据注入行为进行备案备案内容包括更新原因技术方案安全评估报告版本号操作人员信息等\n\n2．国家互联网信息办公室应自2025年1月起每季度组织一次大语言模型持续演进专项审计依据网络安全法第21条重点检查演进日志完整性安全评估执行情况应急回滚机制有效性审计结果向社会公开\n\n3．公安部应建立大语言模型持续演进安全事件报告制度依据网络安全法第25条要求服务提供者在发现因模型演进导致的安全事件后24小时内向属地网信部门和公安机关报告报告内容包括事件性质影响范围处置措施等\n\n4．国家标准化管理委员会应在2025年底前制定大语言模型持续演进技术规范依据标准化法第10条明确演进过程的技术要求安全标准测试方法为行业提供统一的技术指引\n\n5．教育部应联合工业和信息化部在2025年底前开展大语言模型持续演进专业人才培养工程依据职业教育法第15条设立相关专业方向培养具备演进技术安全评估合规管理能力的复合型人才\n\n五、结语\n\n大语言模型的持续演进是技术发展的必然趋势但必须在严格的人工控制和完善的监管框架下进行各相关部门应按照职责分工加快完善制度规范强化过程监管确保大语言模型技术发展始终服务于国家安全社会稳定和人民福祉建议各单位高度重视此项工作加强协调配合共同构建安全可控的大语言模型持续演进治理体系\n\n报告单位XXX\n2025年1月"
           }
         ],
-        "pending": false
+        "pending": false,
+        "session_id": "cbbac724-8176-4f6b-a79a-ec423eeb21b5"
       },
       "trace": {
         "version": 1,
@@ -1302,7 +1306,8 @@
               "auto_disabled": false
             }
           }
-        }
+        },
+        "usage_events": []
       }
     },
     {
@@ -1328,7 +1333,10 @@
           "ingest_window": 6,
           "extract_turn_limit": 1,
           "extract_mode": "auto",
-          "assistant_temperature": 0.2
+          "assistant_temperature": 0.2,
+          "usage_tracking_enabled": true,
+          "usage_prune_min_retrieved": 40,
+          "usage_prune_max_used": 0
         },
         "messages": [
           {
@@ -1348,7 +1356,8 @@
             "content": "(LLM error: <urlopen error [Errno 61] Connection refused>)"
           }
         ],
-        "pending": false
+        "pending": false,
+        "session_id": "a392a2e6-1021-4e28-9661-bde439b7cb01"
       },
       "trace": {
         "version": 1,
@@ -1650,7 +1659,8 @@
               "auto_disabled": false
             }
           }
-        }
+        },
+        "usage_events": []
       }
     },
     {
@@ -1676,7 +1686,10 @@
           "ingest_window": 6,
           "extract_turn_limit": 1,
           "extract_mode": "auto",
-          "assistant_temperature": 0.2
+          "assistant_temperature": 0.2,
+          "usage_tracking_enabled": true,
+          "usage_prune_min_retrieved": 40,
+          "usage_prune_max_used": 0
         },
         "messages": [
           {
@@ -1704,7 +1717,8 @@
             "content": "大语言模型持续演进治理政策建议报告（Word兼容纯文本）\n\n一、基本认识\n\n1．术语与范围界定\n本报告将用户所称“大模型自进化”统一表述为“大语言模型持续演进”。持续演进是指模型在上线运行后，因版本更新、训练与对齐调整、外部知识接入等工程活动导致能力与输出表现发生变化的过程。该过程依赖组织决策、数据供给与工程流程，不等同于模型脱离人类控制自行设定目标并改写自身能力边界。\n\n基于人类反馈的强化学习（指由标注人员或用户对输出质量进行偏好打分，并据此优化模型参数的训练过程）属于训练与对齐手段之一，用于降低不当输出概率，但不构成上线后“自动自我改进”的充分条件。\n\n2．持续演进的主要路径与人工依赖点\n监督微调（指使用标注数据对模型进行再次训练以适配特定任务）依赖数据选择、标注规则、训练配置与验收评测。失效条件包括数据污染、标注偏差固化、评测集覆盖不足。\n\n检索增强（指模型在生成答案前从外部知识库或互联网检索相关内容并据此生成）通常不改变模型参数，但会因知识源更新、检索排序变化与引用链路变化而改变输出。失效条件包括知识源不可信、引用不可追溯、检索日志缺失。\n\n增量训练（指持续增加训练数据并继续训练以更新模型能力）会改变模型参数与输出分布，依赖训练数据来源证明、训练过程记录、版本管理与回滚能力。失效条件包括数据来源不合规、版本差异不可解释、缺少回滚与灰度机制。\n\n强化对齐（指在安全规则、偏好约束下对模型进行对齐训练以减少违规输出）依赖规则集、评测集、对齐目标与人工验收。失效条件包括规则冲突、过度拦截影响可用性、对抗样本绕过。\n\n3．治理对象与管理边界\n治理对象覆盖模型提供者、平台接入方、行业应用单位、数据与算力服务商、外包标注与测评机构。重点管理上线后版本变更、知识注入、参数更新、策略调整、插件与工具接入、接口开放与调用日志等动态行为。管理边界以现行法律法规和部门法定职责为依据，围绕可追溯、可审计、可回滚、可追责建立制度安排。\n\n二、主要风险\n\n1．版本变更不透明导致追责困难\n部分服务主体不披露版本变更范围、训练与对齐调整要点、评测结果摘要，出现违法不良信息、歧视性输出、错误建议引发损失时，执法取证与责任划分缺少证据链，影响事故复盘与整改闭环。\n\n2．动态知识注入带来数据与内容合规缺口\n通过检索增强、知识库更新、工具调用引入外部内容，可能涉及个人信息、重要数据、受版权保护内容的非授权使用。若缺少访问控制、来源记录与日志留存，可能形成持续性合规风险，且难以界定责任主体。\n\n3．训练数据与外包链条引入泄露与投毒风险\n监督微调与增量训练常涉及第三方数据、外包标注、云端训练。若缺少数据分级分类、脱敏处理、最小必要访问、合同约束与审计，可能发生数据泄露、训练数据被投毒、敏感信息被模型记忆并可被诱导输出。\n\n4．对齐规则不一致导致治理效果不可验证\n不同部门、不同场景各自制定安全规则与拦截策略，缺少统一评测基线与冲突处置流程，导致同一模型在不同系统表现不一致，出现可绕过、难解释、难复现、难回滚的问题。\n\n5．重点行业场景放大错误输出后果\n在政务咨询、医疗、金融、教育等领域，模型输出可能被直接采信。若缺少强制复核、来源说明与责任确认，可能造成公众误导、行政争议、经济损失与安全事件。\n\n6．供应链与跨境调用带来安全审查与管控风险\n底座模型、算力、开源组件、插件与第三方接口构成供应链。存在跨境数据传输、境外模型调用或境外更新通道时，可能触发数据出境与网络安全审查相关合规要求，同时增加远程操控、接口滥用与后门风险。\n\n三、管理原则\n\n1．全生命周期管理原则\n将管理范围从上线审核延伸至上线后持续演进，覆盖立项、训练、评测、备案、上线、变更、运行监测、事故处置、退出与数据销毁。\n\n2．版本可追溯与可回滚原则\n形成版本号体系、变更说明、训练与对齐记录、知识源清单、评测结果、风险评估、灰度发布与回滚预案，确保问题可定位、可复现、可回退。\n\n3．最小必要与分级分类原则\n对数据、权限、功能与场景实行分级分类管理与最小必要授权，减少不必要的数据接入、工具调用与跨域联通。\n\n4．以证据为基础的评测审计原则\n以可复现评测、日志证据、第三方测评与穿透式检查作为监管依据，不以企业声明替代核验。\n\n5．主体责任明确原则\n落实“谁提供谁负责、谁接入谁管理、谁使用谁担责、谁外包谁管理、谁审计谁留痕”，将责任落实到法人主体与岗位职责。\n\n四、具体建议\n\n1．国家互联网信息主管部门应在12个月内明确上线后持续演进纳入备案管理的要素清单与提交材料格式，依据《生成式人工智能服务管理暂行办法》有关安全评估与备案管理要求，对版本变更实行增量备案并要求留存变更记录，按次提交变更说明与评测摘要。\n\n2．工业和信息化主管部门应在12个月内组织制定面向公共服务场景的大语言模型版本管理与回滚能力要求，依据《中华人民共和国网络安全法》有关网络运行安全要求，建立抽查测试机制，每半年开展一次抽查并形成通报。\n\n3．省级互联网信息主管部门应自制度发布之日起组织对属地重点服务开展季度检查，依据《网络安全审查办法》有关风险评估与处置要求，核查版本变更记录、知识注入来源清单、日志留存、外包链条管理、数据出境路径与应急预案，形成问题清单并明确整改期限，按季度复核整改结果。\n\n4．市场监督管理部门应自制度发布之日起将大模型相关虚假宣传纳入执法要点，依据《中华人民共和国广告法》《中华人民共和国反不正当竞争法》，对使用“自动进化”“无需人工持续提升”等可能误导用户并弱化责任的宣传行为开展检查，每年发布一次典型案例与合规提示。\n\n5．公安机关网络安全部门应自制度发布之日起对大模型服务的关键日志留存、接口调用管理、异常行为监测与应急处置能力开展抽检，依据《中华人民共和国网络安全法》及网络安全等级保护相关要求，对未按要求留存日志或无法定位调用来源的单位责令整改，按季度复核。\n\n6．数据管理相关主管部门应在12个月内发布面向大模型训练与知识库建设的数据分级分类与合规指引，依据《中华人民共和国数据安全法》《中华人民共和国个人信息保护法》，明确数据来源可证明、最小必要、去标识化处理、敏感信息处理、访问控制与留痕要求，每年组织一次合规评估或抽查。\n\n7．行业主管部门应在12个月内在医疗、金融、政务等重点场景建立“人类复核与责任确认”制度要求，依据《生成式人工智能服务管理暂行办法》有关标识提示与内容安全要求，规定关键结论对外使用前须由具备相应资质人员复核并留存记录，按月抽查复核记录。\n\n8．国家标准化主管部门应在24个月内推动形成大语言模型持续演进的评测基线与对抗测试方法相关标准，依据《中华人民共和国标准化法》，明确安全、偏见、隐私泄露、越权工具调用、提示注入等测试项目，要求重点服务单位每半年委托第三方开展一次评测并报送结果摘要。\n\n9．财政部门与审计机关应自制度发布之日起将政务大模型采购与运维合同纳入合规审查要点，依据《中华人民共和国政府采购法》及相关规定，要求合同明确版本变更披露、数据权属与销毁、外包管理、审计配合、应急处置与违约责任条款，按项目验收节点核验落实情况。\n\n10．互联网信息主管部门会同有关部门应在12个月内建立大模型安全事件统一报送与复盘机制，依据网络安全事件应急处置相关制度要求，明确报送时限、证据清单、影响评估、回滚处置与公众告知规则，对重大事件组织复盘并形成整改要求，按季度汇总通报。\n\n五、结语\n\n大语言模型能力变化来自可管理的工程活动与组织流程。治理重点应聚焦上线后变更管理、知识注入合规、版本可追溯与可回滚、评测审计证据化与主体责任落实。通过备案要素明确、标准约束、检查审计、合同条款与事件复盘机制，可将持续演进带来的不确定性纳入可监管、可追责、可处置范围，支撑依法合规应用。\n\n报告单位：人工智能治理联合研究组（建议）\nXXXX年X月"
           }
         ],
-        "pending": true
+        "pending": false,
+        "session_id": "943b1209-927e-4588-b939-0f1e9c1f07c3"
       },
       "trace": {
         "version": 1,
@@ -2324,6 +2338,248 @@
           "runtime": {
             "llm_provider": "generic",
             "llm_model": "gpt-5.2",
+            "thinking": {
+              "supported": false,
+              "requested": null,
+              "effective": null,
+              "auto_disabled": false
+            }
+          }
+        },
+        "usage_events": []
+      }
+    },
+    {
+      "id": "33d76684-b1fb-4f6b-85d9-59807a9b580e",
+      "meta": {
+        "id": "33d76684-b1fb-4f6b-85d9-59807a9b580e",
+        "title": "hello",
+        "created_at_ms": 1798184905560,
+        "updated_at_ms": 1798184934933
+      },
+      "state": {
+        "config": {
+          "store_dir": "SkillBank",
+          "user_id": "u1",
+          "skill_scope": "all",
+          "rewrite_mode": "always",
+          "rewrite_history_turns": 6,
+          "rewrite_history_chars": 2000,
+          "rewrite_max_query_chars": 256,
+          "min_score": 0.4,
+          "top_k": 1,
+          "history_turns": 100,
+          "ingest_window": 6,
+          "extract_turn_limit": 1,
+          "extract_mode": "auto",
+          "assistant_temperature": 0.2,
+          "usage_tracking_enabled": true,
+          "usage_prune_min_retrieved": 40,
+          "usage_prune_max_used": 0
+        },
+        "messages": [],
+        "pending": false,
+        "session_id": "980c2fc9-011b-4ea5-9c05-3a90b65d96d4"
+      },
+      "trace": {
+        "version": 1,
+        "next_turn_seq": 4,
+        "turns": [
+          {
+            "id": "turn_1",
+            "input": "hello",
+            "started_at_ms": 1798184913140,
+            "finished_at_ms": 1798184913167,
+            "kind": "chat",
+            "command": "",
+            "chat_append": [
+              {
+                "role": "user",
+                "content": "hello"
+              },
+              {
+                "role": "assistant",
+                "content": "Offline mode: no chat LLM configured."
+              }
+            ],
+            "retrieval": {
+              "original_query": "hello",
+              "rewritten_query": null,
+              "search_query": "hello",
+              "event_time": 1798184913167,
+              "scope": "all",
+              "top_k": 1,
+              "min_score": 0.4,
+              "hits": [],
+              "hits_user": [],
+              "hits_library": [],
+              "selected_for_use_ids": [],
+              "selected_for_context_ids": [],
+              "context_injected": false,
+              "error": null
+            },
+            "extraction": null,
+            "usage": {
+              "enabled": true,
+              "status": "skipped",
+              "updated": 0,
+              "deleted_skill_ids": [],
+              "stats": {}
+            },
+            "error": ""
+          },
+          {
+            "id": "turn_2",
+            "input": "/clear",
+            "started_at_ms": 1798184928007,
+            "finished_at_ms": 1798184928019,
+            "kind": "command",
+            "command": "/clear",
+            "chat_append": [
+              {
+                "role": "system",
+                "content": "Conversation cleared."
+              }
+            ],
+            "retrieval": null,
+            "extraction": null,
+            "usage": null,
+            "error": ""
+          },
+          {
+            "id": "turn_3",
+            "input": "/help",
+            "started_at_ms": 1798184934918,
+            "finished_at_ms": 1798184934933,
+            "kind": "command",
+            "command": "/help",
+            "chat_append": [
+              {
+                "role": "system",
+                "content": "Commands:\n  /help\n  /skills\n  /search <query>\n  /export <skill_id>\n  /rewrite auto|always|never\n  /extract auto|always|never\n  /extract_every <n>\n  /extract_now [hint]\n  /scope user|common|all\n  /clear\n\nNotes:\n  - In /extract auto mode, extraction is attempted once every N turns (N=extract_turn_limit).\n    Set N=1 to attempt extraction every turn.\n  - /extract_now [hint] schedules extraction in background (non-blocking).\n"
+              }
+            ],
+            "retrieval": null,
+            "extraction": null,
+            "usage": null,
+            "error": ""
+          }
+        ],
+        "retrieval_events": [
+          {
+            "event_time": 1798184913167,
+            "source": "stream",
+            "turn_id": "turn_1",
+            "retrieval": {
+              "original_query": "hello",
+              "rewritten_query": null,
+              "search_query": "hello",
+              "event_time": 1798184913167,
+              "scope": "all",
+              "top_k": 1,
+              "min_score": 0.4,
+              "hits": [],
+              "hits_user": [],
+              "hits_library": [],
+              "selected_for_use_ids": [],
+              "selected_for_context_ids": [],
+              "context_injected": false,
+              "error": null
+            }
+          },
+          {
+            "event_time": 1798184913167,
+            "source": "stream",
+            "turn_id": "turn_1",
+            "retrieval": {
+              "original_query": "hello",
+              "rewritten_query": null,
+              "search_query": "hello",
+              "event_time": 1798184913167,
+              "scope": "all",
+              "top_k": 1,
+              "min_score": 0.4,
+              "hits": [],
+              "hits_user": [],
+              "hits_library": [],
+              "selected_for_use_ids": [],
+              "selected_for_context_ids": [],
+              "context_injected": false,
+              "error": null
+            }
+          }
+        ],
+        "extraction_events": [],
+        "usage_events": [
+          {
+            "event_time": 1798184913167,
+            "source": "stream",
+            "turn_id": "turn_1",
+            "usage": {
+              "enabled": true,
+              "status": "skipped",
+              "updated": 0,
+              "deleted_skill_ids": [],
+              "stats": {}
+            }
+          }
+        ],
+        "config_events": [
+          {
+            "event_time": 1798184905560,
+            "source": "session/new",
+            "config": {
+              "store_dir": "SkillBank",
+              "user_id": "u1",
+              "skill_scope": "all",
+              "rewrite_mode": "always",
+              "rewrite_history_turns": 6,
+              "rewrite_history_chars": 2000,
+              "rewrite_max_query_chars": 256,
+              "min_score": 0.4,
+              "top_k": 1,
+              "history_turns": 100,
+              "ingest_window": 6,
+              "extract_turn_limit": 1,
+              "extract_mode": "auto",
+              "assistant_temperature": 0.2,
+              "usage_tracking_enabled": true,
+              "usage_prune_min_retrieved": 40,
+              "usage_prune_max_used": 0
+            }
+          }
+        ],
+        "last_result": {
+          "kind": "command",
+          "command": "/help",
+          "chat_append": [
+            {
+              "role": "system",
+              "content": "Commands:\n  /help\n  /skills\n  /search <query>\n  /export <skill_id>\n  /rewrite auto|always|never\n  /extract auto|always|never\n  /extract_every <n>\n  /extract_now [hint]\n  /scope user|common|all\n  /clear\n\nNotes:\n  - In /extract auto mode, extraction is attempted once every N turns (N=extract_turn_limit).\n    Set N=1 to attempt extraction every turn.\n  - /extract_now [hint] schedules extraction in background (non-blocking).\n"
+            }
+          ],
+          "config": {
+            "store_dir": "SkillBank",
+            "user_id": "u1",
+            "skill_scope": "all",
+            "rewrite_mode": "always",
+            "rewrite_history_turns": 6,
+            "rewrite_history_chars": 2000,
+            "rewrite_max_query_chars": 256,
+            "min_score": 0.4,
+            "top_k": 1,
+            "history_turns": 100,
+            "ingest_window": 6,
+            "extract_turn_limit": 1,
+            "extract_mode": "auto",
+            "assistant_temperature": 0.2,
+            "usage_tracking_enabled": true,
+            "usage_prune_min_retrieved": 40,
+            "usage_prune_max_used": 0
+          },
+          "runtime": {
+            "llm_provider": "mock",
+            "llm_model": "",
             "thinking": {
               "supported": false,
               "requested": null,

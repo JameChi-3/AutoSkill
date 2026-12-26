@@ -81,13 +81,15 @@ class EvalRule:
 
 @dataclass
 class SkillVariant:
-    variant_id: str
-    parent_variant_id: str
-    lineage_id: str
-    label: str
-    mutation_type: str
-    notes: str
-    snapshot: SkillSnapshot
+    """A baseline, mutated, or promoted skill state within a lineage."""
+
+    variant_id: str  # Stable identifier for this variant.
+    parent_variant_id: str  # Parent variant ID; "baseline" for generated mutations, empty for registry states.
+    lineage_id: str  # Lineage that owns this variant.
+    label: str  # Human-readable role or mutation label.
+    mutation_type: str  # Generation method, e.g. baseline, active_evo, heuristic:<rule_id>, or llm_mutation.
+    notes: str  # Explanation of the variant's origin or change.
+    snapshot: SkillSnapshot  # Complete skill content represented by this variant.
 
     def to_dict(self) -> Dict[str, Any]:
         return {

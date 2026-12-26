@@ -1,0 +1,786 @@
+{
+  "version": 1,
+  "user_id": "u1",
+  "skills": {
+    "d0b8696d-d6ab-4588-9c15-fe250aeda54e": {
+      "skill_id": "d0b8696d-d6ab-4588-9c15-fe250aeda54e",
+      "name": "Standard release process",
+      "current_version": "0.1.0",
+      "updated_at": "2026-12-23T10:33:20.919533+00:00",
+      "updated_at_ms": 1798022000919,
+      "source_count": 1,
+      "history_count": 1,
+      "version_history_count": 1,
+      "last_channel": "demo",
+      "last_trigger": "",
+      "usage_stats": {
+        "retrieved": 0,
+        "relevant": 0,
+        "used": 0,
+        "last_retrieved_at": 0,
+        "last_relevant_at": 0,
+        "last_used_at": 0
+      },
+      "version_timeline": [
+        {
+          "version": "0.1.0",
+          "name": "Standard release process",
+          "description": "General SOP for common requests related to rollout, before, each.",
+          "updated_at": "2026-12-23T10:33:20+00:00",
+          "is_current": true,
+          "tags": [
+            "rollout",
+            "before",
+            "each"
+          ],
+          "triggers": [
+            "Use when the user asks for a process or checklist.",
+            "Use when you want to reuse a previously mentioned method/SOP."
+          ],
+          "examples_count": 0,
+          "instructions_preview": "Follow this SOP (replace specifics with placeholders like <PROJECT>/<ENV>/<VERSION>): 1) run regression tests 2) canary rollout 3) monitor 4) full rollout For each step, include: action, checks, and failure rollback/fallback plan. Output format: for each step number, provide status/result and what to do next."
+        }
+      ],
+      "sources": [
+        {
+          "source_key": "cbe99851a40cf329edf97d938369477c1d855a90",
+          "channel": "demo",
+          "trigger": "",
+          "session_id": "",
+          "job_id": "",
+          "conversation_id": "",
+          "source_label": "demo",
+          "message_count": 2,
+          "event_count": 0,
+          "user_turn_count": 1,
+          "assistant_turn_count": 1,
+          "latest_user_preview": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout.",
+          "latest_assistant_preview": "Got it.",
+          "last_version": "0.1.0",
+          "first_seen_at": "2026-12-23T10:33:20.919533+00:00",
+          "first_seen_at_ms": 1798022000919,
+          "last_seen_at": "2026-12-23T10:33:20.919533+00:00",
+          "last_seen_at_ms": 1798022000919,
+          "seen_count": 1
+        }
+      ],
+      "history": [
+        {
+          "timestamp": "2026-12-23T10:33:20.919533+00:00",
+          "timestamp_ms": 1798022000919,
+          "version": "0.1.0",
+          "name": "Standard release process",
+          "description": "General SOP for common requests related to rollout, before, each.",
+          "channel": "demo",
+          "trigger": "",
+          "session_id": "",
+          "job_id": "",
+          "conversation_id": "",
+          "source_key": "cbe99851a40cf329edf97d938369477c1d855a90",
+          "source_label": "demo",
+          "message_hash": "60a7656ef3921f1751c29a45d2c1ea58acacd0ad",
+          "message_count": 2,
+          "event_count": 0,
+          "user_turn_count": 1,
+          "assistant_turn_count": 1,
+          "latest_user_preview": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout.",
+          "latest_assistant_preview": "Got it.",
+          "usage_stats": {
+            "retrieved": 0,
+            "relevant": 0,
+            "used": 0,
+            "last_retrieved_at": 0,
+            "last_relevant_at": 0,
+            "last_used_at": 0
+          },
+          "version_history_count": 1,
+          "version_timeline_tail": [
+            {
+              "version": "0.1.0",
+              "name": "Standard release process",
+              "description": "General SOP for common requests related to rollout, before, each.",
+              "updated_at": "2026-12-23T10:33:20+00:00",
+              "is_current": true,
+              "tags": [
+                "rollout",
+                "before",
+                "each"
+              ],
+              "triggers": [
+                "Use when the user asks for a process or checklist.",
+                "Use when you want to reuse a previously mentioned method/SOP."
+              ],
+              "examples_count": 0,
+              "instructions_preview": "Follow this SOP (replace specifics with placeholders like <PROJECT>/<ENV>/<VERSION>): 1) run regression tests 2) canary rollout 3) monitor 4) full rollout For each step, include: action, checks, and failure rollback/fallback plan. Output format: for each step number, provide status/result and what to do next."
+            }
+          ],
+          "messages": [
+            {
+              "role": "user",
+              "content": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout."
+            },
+            {
+              "role": "assistant",
+              "content": "Got it."
+            }
+          ],
+          "events": [],
+          "metadata": {
+            "channel": "demo"
+          },
+          "repeat_count": 1
+        }
+      ]
+    },
+    "b93fcf21-3bc7-4eee-9b41-417cb9717b4d": {
+      "skill_id": "b93fcf21-3bc7-4eee-9b41-417cb9717b4d",
+      "name": "Standard release process",
+      "current_version": "0.1.0",
+      "updated_at": "2026-12-25T07:05:06.905991+00:00",
+      "updated_at_ms": 1798182306905,
+      "source_count": 1,
+      "history_count": 1,
+      "version_history_count": 1,
+      "last_channel": "demo",
+      "last_trigger": "",
+      "usage_stats": {
+        "retrieved": 0,
+        "relevant": 0,
+        "used": 0,
+        "last_retrieved_at": 0,
+        "last_relevant_at": 0,
+        "last_used_at": 0
+      },
+      "version_timeline": [
+        {
+          "version": "0.1.0",
+          "name": "Standard release process",
+          "description": "General SOP for common requests related to rollout, before, each.",
+          "updated_at": "2026-12-25T07:05:06+00:00",
+          "is_current": true,
+          "tags": [
+            "rollout",
+            "before",
+            "each"
+          ],
+          "triggers": [
+            "Use when the user asks for a process or checklist.",
+            "Use when you want to reuse a previously mentioned method/SOP."
+          ],
+          "examples_count": 0,
+          "instructions_preview": "Follow this SOP (replace specifics with placeholders like <PROJECT>/<ENV>/<VERSION>): 1) run regression tests 2) canary rollout 3) monitor 4) full rollout For each step, include: action, checks, and failure rollback/fallback plan. Output format: for each step number, provide status/result and what to do next."
+        }
+      ],
+      "sources": [
+        {
+          "source_key": "cbe99851a40cf329edf97d938369477c1d855a90",
+          "channel": "demo",
+          "trigger": "",
+          "session_id": "",
+          "job_id": "",
+          "conversation_id": "",
+          "source_label": "demo",
+          "message_count": 2,
+          "event_count": 0,
+          "user_turn_count": 1,
+          "assistant_turn_count": 1,
+          "latest_user_preview": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout.",
+          "latest_assistant_preview": "Got it.",
+          "last_version": "0.1.0",
+          "first_seen_at": "2026-12-25T07:05:06.905991+00:00",
+          "first_seen_at_ms": 1798182306905,
+          "last_seen_at": "2026-12-25T07:05:06.905991+00:00",
+          "last_seen_at_ms": 1798182306905,
+          "seen_count": 1
+        }
+      ],
+      "history": [
+        {
+          "timestamp": "2026-12-25T07:05:06.905991+00:00",
+          "timestamp_ms": 1798182306905,
+          "version": "0.1.0",
+          "name": "Standard release process",
+          "description": "General SOP for common requests related to rollout, before, each.",
+          "channel": "demo",
+          "trigger": "",
+          "session_id": "",
+          "job_id": "",
+          "conversation_id": "",
+          "source_key": "cbe99851a40cf329edf97d938369477c1d855a90",
+          "source_label": "demo",
+          "message_hash": "60a7656ef3921f1751c29a45d2c1ea58acacd0ad",
+          "message_count": 2,
+          "event_count": 0,
+          "user_turn_count": 1,
+          "assistant_turn_count": 1,
+          "latest_user_preview": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout.",
+          "latest_assistant_preview": "Got it.",
+          "usage_stats": {
+            "retrieved": 0,
+            "relevant": 0,
+            "used": 0,
+            "last_retrieved_at": 0,
+            "last_relevant_at": 0,
+            "last_used_at": 0
+          },
+          "version_history_count": 1,
+          "version_timeline_tail": [
+            {
+              "version": "0.1.0",
+              "name": "Standard release process",
+              "description": "General SOP for common requests related to rollout, before, each.",
+              "updated_at": "2026-12-25T07:05:06+00:00",
+              "is_current": true,
+              "tags": [
+                "rollout",
+                "before",
+                "each"
+              ],
+              "triggers": [
+                "Use when the user asks for a process or checklist.",
+                "Use when you want to reuse a previously mentioned method/SOP."
+              ],
+              "examples_count": 0,
+              "instructions_preview": "Follow this SOP (replace specifics with placeholders like <PROJECT>/<ENV>/<VERSION>): 1) run regression tests 2) canary rollout 3) monitor 4) full rollout For each step, include: action, checks, and failure rollback/fallback plan. Output format: for each step number, provide status/result and what to do next."
+            }
+          ],
+          "messages": [
+            {
+              "role": "user",
+              "content": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout."
+            },
+            {
+              "role": "assistant",
+              "content": "Got it."
+            }
+          ],
+          "events": [],
+          "metadata": {
+            "channel": "demo"
+          },
+          "repeat_count": 1
+        }
+      ]
+    },
+    "6488cb6b-dad7-46ef-893d-e537823ca367": {
+      "skill_id": "6488cb6b-dad7-46ef-893d-e537823ca367",
+      "name": "Standard release process",
+      "current_version": "0.1.0",
+      "updated_at": "2026-12-25T08:04:32.060964+00:00",
+      "updated_at_ms": 1798185872060,
+      "source_count": 1,
+      "history_count": 1,
+      "version_history_count": 1,
+      "last_channel": "demo",
+      "last_trigger": "",
+      "usage_stats": {
+        "retrieved": 0,
+        "relevant": 0,
+        "used": 0,
+        "last_retrieved_at": 0,
+        "last_relevant_at": 0,
+        "last_used_at": 0
+      },
+      "version_timeline": [
+        {
+          "version": "0.1.0",
+          "name": "Standard release process",
+          "description": "General SOP for common requests related to rollout, before, each.",
+          "updated_at": "2026-12-25T08:04:32+00:00",
+          "is_current": true,
+          "tags": [
+            "rollout",
+            "before",
+            "each"
+          ],
+          "triggers": [
+            "Use when the user asks for a process or checklist.",
+            "Use when you want to reuse a previously mentioned method/SOP."
+          ],
+          "examples_count": 0,
+          "instructions_preview": "Follow this SOP (replace specifics with placeholders like <PROJECT>/<ENV>/<VERSION>): 1) run regression tests 2) canary rollout 3) monitor 4) full rollout For each step, include: action, checks, and failure rollback/fallback plan. Output format: for each step number, provide status/result and what to do next."
+        }
+      ],
+      "sources": [
+        {
+          "source_key": "cbe99851a40cf329edf97d938369477c1d855a90",
+          "channel": "demo",
+          "trigger": "",
+          "session_id": "",
+          "job_id": "",
+          "conversation_id": "",
+          "source_label": "demo",
+          "message_count": 2,
+          "event_count": 0,
+          "user_turn_count": 1,
+          "assistant_turn_count": 1,
+          "latest_user_preview": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout.",
+          "latest_assistant_preview": "Got it.",
+          "last_version": "0.1.0",
+          "first_seen_at": "2026-12-25T08:04:32.060964+00:00",
+          "first_seen_at_ms": 1798185872060,
+          "last_seen_at": "2026-12-25T08:04:32.060964+00:00",
+          "last_seen_at_ms": 1798185872060,
+          "seen_count": 1
+        }
+      ],
+      "history": [
+        {
+          "timestamp": "2026-12-25T08:04:32.060964+00:00",
+          "timestamp_ms": 1798185872060,
+          "version": "0.1.0",
+          "name": "Standard release process",
+          "description": "General SOP for common requests related to rollout, before, each.",
+          "channel": "demo",
+          "trigger": "",
+          "session_id": "",
+          "job_id": "",
+          "conversation_id": "",
+          "source_key": "cbe99851a40cf329edf97d938369477c1d855a90",
+          "source_label": "demo",
+          "message_hash": "60a7656ef3921f1751c29a45d2c1ea58acacd0ad",
+          "message_count": 2,
+          "event_count": 0,
+          "user_turn_count": 1,
+          "assistant_turn_count": 1,
+          "latest_user_preview": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout.",
+          "latest_assistant_preview": "Got it.",
+          "usage_stats": {
+            "retrieved": 0,
+            "relevant": 0,
+            "used": 0,
+            "last_retrieved_at": 0,
+            "last_relevant_at": 0,
+            "last_used_at": 0
+          },
+          "version_history_count": 1,
+          "version_timeline_tail": [
+            {
+              "version": "0.1.0",
+              "name": "Standard release process",
+              "description": "General SOP for common requests related to rollout, before, each.",
+              "updated_at": "2026-12-25T08:04:32+00:00",
+              "is_current": true,
+              "tags": [
+                "rollout",
+                "before",
+                "each"
+              ],
+              "triggers": [
+                "Use when the user asks for a process or checklist.",
+                "Use when you want to reuse a previously mentioned method/SOP."
+              ],
+              "examples_count": 0,
+              "instructions_preview": "Follow this SOP (replace specifics with placeholders like <PROJECT>/<ENV>/<VERSION>): 1) run regression tests 2) canary rollout 3) monitor 4) full rollout For each step, include: action, checks, and failure rollback/fallback plan. Output format: for each step number, provide status/result and what to do next."
+            }
+          ],
+          "messages": [
+            {
+              "role": "user",
+              "content": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout."
+            },
+            {
+              "role": "assistant",
+              "content": "Got it."
+            }
+          ],
+          "events": [],
+          "metadata": {
+            "channel": "demo"
+          },
+          "repeat_count": 1
+        }
+      ]
+    },
+    "3cfbd60f-d053-4c72-b845-2ce663998d9b": {
+      "skill_id": "3cfbd60f-d053-4c72-b845-2ce663998d9b",
+      "name": "Standard release process",
+      "current_version": "0.1.0",
+      "updated_at": "2026-12-25T14:02:51.333390+00:00",
+      "updated_at_ms": 1798207371333,
+      "source_count": 1,
+      "history_count": 1,
+      "version_history_count": 1,
+      "last_channel": "demo",
+      "last_trigger": "",
+      "usage_stats": {
+        "retrieved": 0,
+        "relevant": 0,
+        "used": 0,
+        "last_retrieved_at": 0,
+        "last_relevant_at": 0,
+        "last_used_at": 0
+      },
+      "version_timeline": [
+        {
+          "version": "0.1.0",
+          "name": "Standard release process",
+          "description": "General SOP for common requests related to rollout, before, each.",
+          "updated_at": "2026-12-25T14:02:51+00:00",
+          "is_current": true,
+          "tags": [
+            "rollout",
+            "before",
+            "each"
+          ],
+          "triggers": [
+            "Use when the user asks for a process or checklist.",
+            "Use when you want to reuse a previously mentioned method/SOP."
+          ],
+          "examples_count": 0,
+          "instructions_preview": "Follow this SOP (replace specifics with placeholders like <PROJECT>/<ENV>/<VERSION>): 1) run regression tests 2) canary rollout 3) monitor 4) full rollout For each step, include: action, checks, and failure rollback/fallback plan. Output format: for each step number, provide status/result and what to do next."
+        }
+      ],
+      "sources": [
+        {
+          "source_key": "cbe99851a40cf329edf97d938369477c1d855a90",
+          "channel": "demo",
+          "trigger": "",
+          "session_id": "",
+          "job_id": "",
+          "conversation_id": "",
+          "source_label": "demo",
+          "message_count": 2,
+          "event_count": 0,
+          "user_turn_count": 1,
+          "assistant_turn_count": 1,
+          "latest_user_preview": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout.",
+          "latest_assistant_preview": "Got it.",
+          "last_version": "0.1.0",
+          "first_seen_at": "2026-12-25T14:02:51.333390+00:00",
+          "first_seen_at_ms": 1798207371333,
+          "last_seen_at": "2026-12-25T14:02:51.333390+00:00",
+          "last_seen_at_ms": 1798207371333,
+          "seen_count": 1
+        }
+      ],
+      "history": [
+        {
+          "timestamp": "2026-12-25T14:02:51.333390+00:00",
+          "timestamp_ms": 1798207371333,
+          "version": "0.1.0",
+          "name": "Standard release process",
+          "description": "General SOP for common requests related to rollout, before, each.",
+          "channel": "demo",
+          "trigger": "",
+          "session_id": "",
+          "job_id": "",
+          "conversation_id": "",
+          "source_key": "cbe99851a40cf329edf97d938369477c1d855a90",
+          "source_label": "demo",
+          "message_hash": "60a7656ef3921f1751c29a45d2c1ea58acacd0ad",
+          "message_count": 2,
+          "event_count": 0,
+          "user_turn_count": 1,
+          "assistant_turn_count": 1,
+          "latest_user_preview": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout.",
+          "latest_assistant_preview": "Got it.",
+          "usage_stats": {
+            "retrieved": 0,
+            "relevant": 0,
+            "used": 0,
+            "last_retrieved_at": 0,
+            "last_relevant_at": 0,
+            "last_used_at": 0
+          },
+          "version_history_count": 1,
+          "version_timeline_tail": [
+            {
+              "version": "0.1.0",
+              "name": "Standard release process",
+              "description": "General SOP for common requests related to rollout, before, each.",
+              "updated_at": "2026-12-25T14:02:51+00:00",
+              "is_current": true,
+              "tags": [
+                "rollout",
+                "before",
+                "each"
+              ],
+              "triggers": [
+                "Use when the user asks for a process or checklist.",
+                "Use when you want to reuse a previously mentioned method/SOP."
+              ],
+              "examples_count": 0,
+              "instructions_preview": "Follow this SOP (replace specifics with placeholders like <PROJECT>/<ENV>/<VERSION>): 1) run regression tests 2) canary rollout 3) monitor 4) full rollout For each step, include: action, checks, and failure rollback/fallback plan. Output format: for each step number, provide status/result and what to do next."
+            }
+          ],
+          "messages": [
+            {
+              "role": "user",
+              "content": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout."
+            },
+            {
+              "role": "assistant",
+              "content": "Got it."
+            }
+          ],
+          "events": [],
+          "metadata": {
+            "channel": "demo"
+          },
+          "repeat_count": 1
+        }
+      ]
+    },
+    "bd1d9a1c-3a8c-4e1e-beeb-f3bc49a90b7e": {
+      "skill_id": "bd1d9a1c-3a8c-4e1e-beeb-f3bc49a90b7e",
+      "name": "Standard release process",
+      "current_version": "0.1.0",
+      "updated_at": "2026-12-25T14:23:11.500492+00:00",
+      "updated_at_ms": 1798208591500,
+      "source_count": 1,
+      "history_count": 1,
+      "version_history_count": 1,
+      "last_channel": "demo",
+      "last_trigger": "",
+      "usage_stats": {
+        "retrieved": 0,
+        "relevant": 0,
+        "used": 0,
+        "last_retrieved_at": 0,
+        "last_relevant_at": 0,
+        "last_used_at": 0
+      },
+      "version_timeline": [
+        {
+          "version": "0.1.0",
+          "name": "Standard release process",
+          "description": "General SOP for common requests related to rollout, before, each.",
+          "updated_at": "2026-12-25T14:23:11+00:00",
+          "is_current": true,
+          "tags": [
+            "rollout",
+            "before",
+            "each"
+          ],
+          "triggers": [
+            "Use when the user asks for a process or checklist.",
+            "Use when you want to reuse a previously mentioned method/SOP."
+          ],
+          "examples_count": 0,
+          "instructions_preview": "Follow this SOP (replace specifics with placeholders like <PROJECT>/<ENV>/<VERSION>): 1) run regression tests 2) canary rollout 3) monitor 4) full rollout For each step, include: action, checks, and failure rollback/fallback plan. Output format: for each step number, provide status/result and what to do next."
+        }
+      ],
+      "sources": [
+        {
+          "source_key": "cbe99851a40cf329edf97d938369477c1d855a90",
+          "channel": "demo",
+          "trigger": "",
+          "session_id": "",
+          "job_id": "",
+          "conversation_id": "",
+          "source_label": "demo",
+          "message_count": 2,
+          "event_count": 0,
+          "user_turn_count": 1,
+          "assistant_turn_count": 1,
+          "latest_user_preview": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout.",
+          "latest_assistant_preview": "Got it.",
+          "last_version": "0.1.0",
+          "first_seen_at": "2026-12-25T14:23:11.500492+00:00",
+          "first_seen_at_ms": 1798208591500,
+          "last_seen_at": "2026-12-25T14:23:11.500492+00:00",
+          "last_seen_at_ms": 1798208591500,
+          "seen_count": 1
+        }
+      ],
+      "history": [
+        {
+          "timestamp": "2026-12-25T14:23:11.500492+00:00",
+          "timestamp_ms": 1798208591500,
+          "version": "0.1.0",
+          "name": "Standard release process",
+          "description": "General SOP for common requests related to rollout, before, each.",
+          "channel": "demo",
+          "trigger": "",
+          "session_id": "",
+          "job_id": "",
+          "conversation_id": "",
+          "source_key": "cbe99851a40cf329edf97d938369477c1d855a90",
+          "source_label": "demo",
+          "message_hash": "60a7656ef3921f1751c29a45d2c1ea58acacd0ad",
+          "message_count": 2,
+          "event_count": 0,
+          "user_turn_count": 1,
+          "assistant_turn_count": 1,
+          "latest_user_preview": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout.",
+          "latest_assistant_preview": "Got it.",
+          "usage_stats": {
+            "retrieved": 0,
+            "relevant": 0,
+            "used": 0,
+            "last_retrieved_at": 0,
+            "last_relevant_at": 0,
+            "last_used_at": 0
+          },
+          "version_history_count": 1,
+          "version_timeline_tail": [
+            {
+              "version": "0.1.0",
+              "name": "Standard release process",
+              "description": "General SOP for common requests related to rollout, before, each.",
+              "updated_at": "2026-12-25T14:23:11+00:00",
+              "is_current": true,
+              "tags": [
+                "rollout",
+                "before",
+                "each"
+              ],
+              "triggers": [
+                "Use when the user asks for a process or checklist.",
+                "Use when you want to reuse a previously mentioned method/SOP."
+              ],
+              "examples_count": 0,
+              "instructions_preview": "Follow this SOP (replace specifics with placeholders like <PROJECT>/<ENV>/<VERSION>): 1) run regression tests 2) canary rollout 3) monitor 4) full rollout For each step, include: action, checks, and failure rollback/fallback plan. Output format: for each step number, provide status/result and what to do next."
+            }
+          ],
+          "messages": [
+            {
+              "role": "user",
+              "content": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout."
+            },
+            {
+              "role": "assistant",
+              "content": "Got it."
+            }
+          ],
+          "events": [],
+          "metadata": {
+            "channel": "demo"
+          },
+          "repeat_count": 1
+        }
+      ]
+    },
+    "57f558c4-2a08-4658-a7de-1db5707f49d2": {
+      "skill_id": "57f558c4-2a08-4658-a7de-1db5707f49d2",
+      "name": "Standard release process",
+      "current_version": "0.1.0",
+      "updated_at": "2026-12-25T15:15:31.840141+00:00",
+      "updated_at_ms": 1798211731840,
+      "source_count": 1,
+      "history_count": 1,
+      "version_history_count": 1,
+      "last_channel": "demo",
+      "last_trigger": "",
+      "usage_stats": {
+        "retrieved": 0,
+        "relevant": 0,
+        "used": 0,
+        "last_retrieved_at": 0,
+        "last_relevant_at": 0,
+        "last_used_at": 0
+      },
+      "version_timeline": [
+        {
+          "version": "0.1.0",
+          "name": "Standard release process",
+          "description": "General SOP for common requests related to rollout, before, each.",
+          "updated_at": "2026-12-25T15:15:31+00:00",
+          "is_current": true,
+          "tags": [
+            "rollout",
+            "before",
+            "each"
+          ],
+          "triggers": [
+            "Use when the user asks for a process or checklist.",
+            "Use when you want to reuse a previously mentioned method/SOP."
+          ],
+          "examples_count": 0,
+          "instructions_preview": "Follow this SOP (replace specifics with placeholders like <PROJECT>/<ENV>/<VERSION>): 1) run regression tests 2) canary rollout 3) monitor 4) full rollout For each step, include: action, checks, and failure rollback/fallback plan. Output format: for each step number, provide status/result and what to do next."
+        }
+      ],
+      "sources": [
+        {
+          "source_key": "cbe99851a40cf329edf97d938369477c1d855a90",
+          "channel": "demo",
+          "trigger": "",
+          "session_id": "",
+          "job_id": "",
+          "conversation_id": "",
+          "source_label": "demo",
+          "message_count": 2,
+          "event_count": 0,
+          "user_turn_count": 1,
+          "assistant_turn_count": 1,
+          "latest_user_preview": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout.",
+          "latest_assistant_preview": "Got it.",
+          "last_version": "0.1.0",
+          "first_seen_at": "2026-12-25T15:15:31.840141+00:00",
+          "first_seen_at_ms": 1798211731840,
+          "last_seen_at": "2026-12-25T15:15:31.840141+00:00",
+          "last_seen_at_ms": 1798211731840,
+          "seen_count": 1
+        }
+      ],
+      "history": [
+        {
+          "timestamp": "2026-12-25T15:15:31.840141+00:00",
+          "timestamp_ms": 1798211731840,
+          "version": "0.1.0",
+          "name": "Standard release process",
+          "description": "General SOP for common requests related to rollout, before, each.",
+          "channel": "demo",
+          "trigger": "",
+          "session_id": "",
+          "job_id": "",
+          "conversation_id": "",
+          "source_key": "cbe99851a40cf329edf97d938369477c1d855a90",
+          "source_label": "demo",
+          "message_hash": "60a7656ef3921f1751c29a45d2c1ea58acacd0ad",
+          "message_count": 2,
+          "event_count": 0,
+          "user_turn_count": 1,
+          "assistant_turn_count": 1,
+          "latest_user_preview": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout.",
+          "latest_assistant_preview": "Got it.",
+          "usage_stats": {
+            "retrieved": 0,
+            "relevant": 0,
+            "used": 0,
+            "last_retrieved_at": 0,
+            "last_relevant_at": 0,
+            "last_used_at": 0
+          },
+          "version_history_count": 1,
+          "version_timeline_tail": [
+            {
+              "version": "0.1.0",
+              "name": "Standard release process",
+              "description": "General SOP for common requests related to rollout, before, each.",
+              "updated_at": "2026-12-25T15:15:31+00:00",
+              "is_current": true,
+              "tags": [
+                "rollout",
+                "before",
+                "each"
+              ],
+              "triggers": [
+                "Use when the user asks for a process or checklist.",
+                "Use when you want to reuse a previously mentioned method/SOP."
+              ],
+              "examples_count": 0,
+              "instructions_preview": "Follow this SOP (replace specifics with placeholders like <PROJECT>/<ENV>/<VERSION>): 1) run regression tests 2) canary rollout 3) monitor 4) full rollout For each step, include: action, checks, and failure rollback/fallback plan. Output format: for each step number, provide status/result and what to do next."
+            }
+          ],
+          "messages": [
+            {
+              "role": "user",
+              "content": "Before each release: run regression tests -> canary rollout -> monitor -> full rollout."
+            },
+            {
+              "role": "assistant",
+              "content": "Got it."
+            }
+          ],
+          "events": [],
+          "metadata": {
+            "channel": "demo"
+          },
+          "repeat_count": 1
+        }
+      ]
+    }
+  }
+}

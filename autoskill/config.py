@@ -58,28 +58,38 @@ class AutoSkillConfig:
     All provider configs are plain dicts to keep the SDK dependency-free.
     """
 
+    # Provider configuration used by the LLM for skill extraction and maintenance.
     llm: Dict[str, Any] = field(default_factory=lambda: {"provider": "mock"})
+    # Provider configuration used to generate embeddings for skill retrieval.
     embeddings: Dict[str, Any] = field(
         default_factory=lambda: {"provider": "hashing", "dims": 256}
     )
     # Default to local filesystem store (SKILL.md under repo_root/SkillBank).
     store: Dict[str, Any] = field(default_factory=_default_store)
 
+    # Logical namespace identifier for separating stored skills.
     namespace: str = "default"
 
-    maintenance_strategy: str = "llm"  # "heuristic" | "llm"
+    # Maintenance mode for new candidates: "heuristic" or "llm".
+    maintenance_strategy: str = "llm"
+    # Similarity score at or above which a candidate is considered a duplicate.
     dedupe_similarity_threshold: float = 0.4
+    # Maximum number of skill candidates extracted per ingest (clamped to 0 or 1).
     max_candidates_per_ingest: int = 1
+    # Maximum number of similar existing skills retrieved for dedupe/merge decisions.
     max_similar_skills_to_consider: int = 5
 
+    # Default number of results returned by skill search when no limit is provided.
     default_search_limit: int = 5
     # "chars" here means sizing units: CJK ideographs count by character; ASCII/English counts by word.
     max_context_chars: int = 6_000
     # Hybrid retrieval weight: final = (1 - bm25_weight) * embedding + bm25_weight * BM25.
     bm25_weight: float = 0.1
 
+    # Redact sensitive identifiers from source content before sending it to the LLM.
     redact_sources_before_llm: bool = True
 
+    # Persist original messages/events as skill provenance.
     store_sources: bool = True
 
     extra: Optional[Dict[str, Any]] = None

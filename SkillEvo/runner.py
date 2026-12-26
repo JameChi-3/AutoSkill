@@ -44,13 +44,16 @@ class SkillEvoRunner:
             user_id=user_id,
             skill_id=skill_id,
         )
+
         eval_rules = self.eval_compiler.compile(skill=skill_snapshot, lineage=lineage)
         eval_dir = lineage_eval_dir(self.config, lineage.lineage_id)
+        print(f"{eval_dir=}")
         ensure_dir(eval_dir)
         write_json(eval_dir / "eval_spec.json", {"rules": [x.to_dict() for x in eval_rules]})
 
         run_id = self._run_id()
         run_dir = lineage_run_dir(self.config, lineage.lineage_id, run_id)
+        print(f"{run_dir=}")
         ensure_dir(run_dir)
 
         dev_samples = [x for x in samples if x.split == "mutate_dev"]
@@ -125,6 +128,7 @@ class SkillEvoRunner:
             split="promotion_test",
             repeats=self.config.promotion_repeats,
         )
+
         best_test_eval, best_test_summary = self._evaluate_variant(
             variant=best_variant,
             samples=test_samples,
@@ -132,6 +136,7 @@ class SkillEvoRunner:
             split="promotion_test",
             repeats=self.config.promotion_repeats,
         )
+
         all_outputs.extend(x.to_dict() for x in champion_test_eval)
         all_outputs.extend(x.to_dict() for x in best_test_eval)
         all_judgments.extend(self._flatten_judgments(champion_test_eval))
@@ -186,9 +191,14 @@ class SkillEvoRunner:
         repeats: int,
     ) -> Tuple[List[SampleEvaluation], VariantSummary]:
         outputs: List[SampleEvaluation] = []
+
+        # repeat 迭代次数
         for repeat_idx in range(max(1, int(repeats or 1))):
+            # sample 样本遍历
             for sample in samples:
+                # 开始利用 llm 评估 
                 response_text = self._generate_response(snapshot=variant.snapshot, sample=sample)
+                
                 sample_eval = SampleEvaluation(
                     sample_id=(f"{sample.sample_id}:r{repeat_idx + 1}" if repeats > 1 else sample.sample_id),
                     variant_id=variant.variant_id,
@@ -204,6 +214,7 @@ class SkillEvoRunner:
                     ],
                 )
                 outputs.append(sample_eval)
+        
         total_score = float(sum(x.total_score() for x in outputs))
         total_rules = sum(len(x.outcomes) for x in outputs)
         passed_rules = sum(1 for x in outputs for rule in x.outcomes if rule.passed)
@@ -372,4 +383,4 @@ class SkillEvoRunner:
         return rows
 
     def _run_id(self) -> str:
-        return datetime.now(tz=timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+        return datetime.now(tz=timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")

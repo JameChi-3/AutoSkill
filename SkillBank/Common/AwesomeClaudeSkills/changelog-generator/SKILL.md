@@ -1,4 +1,5 @@
 ---
+id: "33592803-d4c8-588e-986d-3af88145dbd5"
 name: changelog-generator
 description: >-
   Generates user-facing changelogs and release notes from git commit history.

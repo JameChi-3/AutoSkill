@@ -40,12 +40,13 @@ def main() -> None:
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return
 
-    sdk = build_evo_sdk(config)
+    sdk = build_evo_sdk(config) # 构建 AutoSkill
     replay_builder = ReplayBuilder(config=config, sdk=sdk)
     lineage, skill_snapshot, samples, _online, _offline = replay_builder.build_for_skill(
         user_id=str(args.user_id),
         skill_id=str(args.skill_id),
     )
+
     if args.command == "build-replay":
         print(
             json.dumps(
